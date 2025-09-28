@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST \"http://127.0.0.1:8000/api/search\" -H \"Content-Type: application/json\" -d '{\"\"\"\"query\"\"\"\":\"\"\"\"artificial intelligence\"\"\"\"}')",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=artificial%20intelligence\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/media?q=test\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/health\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=technology\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=laptops\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=smartphones\")",
+      "Bash(git add:*)",
+      "Bash(tar:*)",
+      "Bash(uvicorn:*)",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=AI+robotics\")",
+      "Bash(curl -s \"http://127.0.0.1:8000\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/navigate\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/navigate?url=https://example.com\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/auto-login\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=test+query\")",
+      "Bash(pip install:*)",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=best+smartphones+2024\")",
+      "Bash(python -c \"import sys, json; data=json.load(sys.stdin); print(''''🚀 OrbisAI Search Results:''''); print(f''''Query: {data[\"\"query\"\"]}''''); print(f''''Results: {len(data[\"\"results\"\"])}''''); print(f''''AI Powered: {data[\"\"ai_powered\"\"]}''''); print(f''''Sample: {data[\"\"results\"\"][0][\"\"title\"\"] if data[\"\"results\"\"] else \"\"None\"\"}'''')\")",
+      "Bash(python -c \"import sys, json; data=json.load(sys.stdin); print(''''OrbisAI Search Results:''''); print(f''''Query: {data[\"\"query\"\"]}''''); print(f''''Results: {len(data[\"\"results\"\"])}''''); print(f''''AI Powered: {data[\"\"ai_powered\"\"]}''''); print(f''''Browser Automation: {data[\"\"browser_automation\"\"]}''''); print(f''''Sample Title: {data[\"\"results\"\"][0][\"\"title\"\"][:50] if data[\"\"results\"\"] else \"\"None\"\"}'''')\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/health\")",
+      "Bash(python:*)",
+      "Bash(curl -s \"http://127.0.0.1:8000/\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/search?q=test\")",
+      "Bash(playwright install)",
+      "Bash(playwright install:*)",
+      "Bash(curl -s -X POST \"http://127.0.0.1:8000/api/navigate\" -H \"Content-Type: application/json\" -d \"{\"\"url\"\":\"\"https://example.com\"\",\"\"action\"\":\"\"visit\"\",\"\"options\"\":{\"\"wait_for\"\":\"\"load\"\"}}\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
